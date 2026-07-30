@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prenotazioni — Skyline Catania</title>
+<meta name="description" content="Prenota il tuo soggiorno a Skyline Catania: miglior prezzo diretto e benvenuto esclusivo al rooftop.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body class="on-dark" style="background:var(--navy)">
+
+<div class="loader">
+  <img class="loader-logo" src="assets/logo-gold.png" alt="Skyline Catania">
+  <div class="loader-line"><span></span></div>
+</div>
+
+<header class="header scrolled">
+  <div class="container header-inner">
+    <nav class="nav-links">
+      <a href="camere.html" data-i18n="nav.rooms">Camere</a>
+      <a href="struttura.html" data-i18n="nav.structure">Struttura</a>
+    </nav>
+    <a href="index.html" class="logo"><img src="assets/logo-white.png" alt="Skyline Catania"></a>
+    <div class="nav-right">
+      <a href="contatti.html" data-i18n="nav.contacts">Contatti</a>
+      <div class="lang">
+        <button data-lang="it">IT</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="es">ES</button>
+        <button data-lang="fr">FR</button>
+        <button data-lang="zh">中文</button>
+      </div>
+      <a href="prenotazioni.html" class="btn nav-book" data-i18n="nav.book">Prenota</a>
+      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="nav">
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="camere.html" data-i18n="nav.rooms">Camere</a>
+      <a href="struttura.html" data-i18n="nav.structure">Struttura</a>
+      <a href="contatti.html" data-i18n="nav.contacts">Contatti</a>
+      <a href="prenotazioni.html" class="btn nav-book" data-i18n="nav.book">Prenota</a>
+      <div class="lang">
+        <button data-lang="it">IT</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="es">ES</button>
+        <button data-lang="fr">FR</button>
+        <button data-lang="zh">中文</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker" data-i18n="bk.hero.kicker">Prenotazioni</span>
+    <h1 data-i18n="bk.hero.title">Prenota il tuo soggiorno</h1>
+    <hr class="gold-line" style="margin-left:auto;margin-right:auto">
+    <p class="lead" style="margin:0 auto;color:#C9CFDF" data-i18n="bk.hero.sub"></p>
+  </div>
+</section>
+
+<section class="on-dark" style="padding-top:1rem">
+  <div class="container form-wrap">
+    <!-- TODO: collegare a booking engine / backend quando disponibile -->
+    <form data-form="booking" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <label for="bk-name" data-i18n="bk.name">Nome e cognome</label>
+          <input id="bk-name" name="Nome" type="text" required>
+        </div>
+        <div class="field">
+          <label for="bk-email" data-i18n="bk.email">Email</label>
+          <input id="bk-email" name="Email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="bk-phone" data-i18n="bk.phone">Telefono</label>
+          <input id="bk-phone" name="Telefono" type="tel">
+        </div>
+        <div class="field">
+          <label for="bk-guests" data-i18n="bk.guests">Ospiti</label>
+          <select id="bk-guests" name="Ospiti">
+            <option>1</option><option selected>2</option><option>3</option><option>4</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bk-in" data-i18n="bk.checkin">Check-in</label>
+          <input id="bk-in" name="Check-in" type="date" required>
+        </div>
+        <div class="field">
+          <label for="bk-out" data-i18n="bk.checkout">Check-out</label>
+          <input id="bk-out" name="Check-out" type="date" required>
+        </div>
+        <div class="field full">
+          <label for="bk-room" data-i18n="bk.room">Camera</label>
+          <select id="bk-room" name="Camera">
+            <option value="" data-i18n="bk.room.any">Nessuna preferenza</option>
+            <option>Etna Suite</option>
+            <option>Liotru Room</option>
+            <option>Duomo Suite</option>
+            <option>Jonio Room</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="bk-msg" data-i18n="bk.msg">Note e richieste speciali</label>
+          <textarea id="bk-msg" name="Note" rows="4" data-i18n-ph="bk.msg.ph"></textarea>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button type="submit" class="btn solid" data-i18n="bk.submit">Invia richiesta</button>
+        <p class="form-sent form-note" style="display:none" data-i18n="bk.sent"></p>
+        <p class="form-note"><span data-i18n="bk.note">Oppure contattaci direttamente:</span>
+          <a href="tel:+390000000000">+39 000 000 0000</a> ·
+          <a href="mailto:info@skylinecatania.it">info@skylinecatania.it</a>
+        </p>
+      </div>
+    </form>
+
+    <div class="perks">
+      <div class="perk reveal"><h3 data-i18n="bk.perk1.t">Miglior prezzo diretto</h3><p data-i18n="bk.perk1.d"></p></div>
+      <div class="perk reveal d1"><h3 data-i18n="bk.perk2.t">Conferma rapida</h3><p data-i18n="bk.perk2.d"></p></div>
+      <div class="perk reveal d2"><h3 data-i18n="bk.perk3.t">Benvenuto al rooftop</h3><p data-i18n="bk.perk3.d"></p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/logo-white.png" alt="Skyline Catania">
+        <p data-i18n="footer.desc"></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.nav">Esplora</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="camere.html" data-i18n="nav.rooms">Camere</a></li>
+          <li><a href="struttura.html" data-i18n="nav.structure">Struttura</a></li>
+          <li><a href="prenotazioni.html" data-i18n="nav.book">Prenota</a></li>
+          <li><a href="contatti.html" data-i18n="nav.contacts">Contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contacts">Contatti</h4>
+        <ul>
+          <li><a href="contatti.html">Centro Storico, Catania</a></li>
+          <li><a href="tel:+390000000000">+39 000 000 0000</a></li>
+          <li><a href="mailto:info@skylinecatania.it">info@skylinecatania.it</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.info">Informazioni</h4>
+        <ul>
+          <li><a href="#" data-i18n="footer.privacy">Privacy Policy</a></li>
+          <li><a href="#" data-i18n="footer.cookie">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Skyline Catania</span>
+      <span data-i18n="footer.credits">Sito realizzato da Freeze Studio</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="js/i18n.js?v=5"></script>
+<script src="js/main.js?v=6"></script>
+</body>
+</html>
